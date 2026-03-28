@@ -3,34 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Manguebeat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Manguebeat Impacto</title>
 </head>
 <body>
-    <header>
-       <nav>
-            <ul>
-                <li><a href="index.html">Manguebeat</a></li>
-                <li><a href="impacto.html">Impactos</a></li>
+    <header class="bg-success-subtle text-center p-4">
+        <nav class="mb-3">
+            <ul class="nav justify-content-center">
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-semibold" href="index.html">Manguebeat</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-semibold" href="impacto.html">Impactos</a>
+                </li>
             </ul>
         </nav>
-        <img src="images/carangueijo.png" alt="">
-        <h1>Manguebeat: Principais artistas</h1>
-        
-    </header>
 
-<main>
-    <h3>O Manguebeat foi impulsionado por artistas que buscavam reinventar a 
-        música brasileira a partir da realidade de Recife. Entre os principais nomes do movimento estão:</h3>
-    <h4>Chico Science & Nação Zumbi</h4>
-A banda liderada por Chico Science é considerada um dos maiores símbolos do Manguebeat. Seu trabalho combinava maracatu 
-com rock, funk e música eletrônica, criando uma identidade sonora única. Suas letras abordavam temas como desigualdade social, 
-urbanização e identidade cultural.
-<h4>Mundo Livre S/A</h4>
-Liderada por Fred 04, essa banda teve papel fundamental na criação do movimento. Seu estilo misturava samba, punk e música pop, 
-sempre com uma abordagem crítica e bem-humorada da realidade brasileira.
-Esses artistas ajudaram a consolidar o Manguebeat como um movimento inovador, capaz de dialogar com diferentes culturas e 
-transformar a cena musical nacional.</p>
-</main>
+        <img src="images/carangueijo.png" class="img-fluid mb-3" style="max-width:150px;" alt="Caranguejo">
+
+        <h1 class="fw-bold">Manguebeat: cultura, resistência e inovação em Recife</h1>
+    </header>
+    <main class="container my-5">
+        <div class="bg-white p-4 rounded shadow-sm">
+            <h2 class="text-success mb-3">Artistas do movimento</h2>
+            <div class="row align-items-center mb-5">
+    <div class="col-md-6">
+        <h4 class="text-muted">Chico Science & Nação Zumbi</h4>
+        <p class="text-muted">
+            A banda liderada por Chico Science é considerada um dos maiores símbolos do Manguebeat. 
+            Seu trabalho combinava maracatu com rock, funk e música eletrônica, criando uma identidade sonora única. 
+            Suas letras abordavam temas como desigualdade social, urbanização e identidade cultural.
+        </p>
+    </div>
+    <div class="col-md-6">
+        <img src="./images/Chico Science&NaçãoZumbi.png" class="img-fluid rounded shadow-sm" 
+        alt="Chico Science e Nação Zumbi">
+    </div>
+</div>
+<div class="row align-items-center mb-5">
+    <div class="col-md-6 order-md-2">
+        <h4 class="text-muted">Mundo Livre S/A</h4>
+        <p class="text-muted">
+            Liderada por Fred 04, essa banda teve papel fundamental na criação do movimento. 
+            Seu estilo misturava samba, punk e música pop, sempre com uma abordagem crítica e bem-humorada da realidade brasileira.
+            Esses artistas ajudaram a consolidar o Manguebeat como um movimento inovador.
+        </p>
+    </div>
+    <div class="col-md-6 order-md-1">
+        <img src="./images/Mundo Livre SA.png" class="img-fluid rounded shadow-sm" 
+        alt="Mundo Livre S/A">
+    </div>
+</div>
+        </div>
+    </main>
+    <footer class="bg-success-subtle text-center py-3">
+        <p class="mb-0">Giovana & Julia 2026 &copy;</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
